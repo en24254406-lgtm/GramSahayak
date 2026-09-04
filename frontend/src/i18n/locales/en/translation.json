@@ -1,0 +1,230 @@
+{
+  "nav": {
+    "home": "Home",
+    "schemes": "Schemes",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Login",
+    "signup": "Sign Up",
+    "dashboard": "Dashboard",
+    "saved": "Saved Schemes",
+    "logout": "Logout",
+    "settings": "Settings"
+  },
+  "hero": {
+    "title": "Find Government Schemes Easily",
+    "subtitle": "Discover Central and State Government Schemes in one place.",
+    "searchPlaceholder": "Search schemes...",
+    "cta": "Explore Schemes"
+  },
+  "categories": {
+    "title": "Categories",
+    "subtitle": "Browse Schemes by Category",
+    "description": "Find government schemes based on your needs. Explore categories designed for students, farmers, women, businesses, healthcare, housing, and many more.",
+    "education": "Education",
+    "educationDesc": "Scholarships & Student Schemes",
+    "farmer": "Farmer",
+    "farmerDesc": "Agriculture & PM Kisan",
+    "health": "Health",
+    "healthDesc": "Medical & Insurance",
+    "business": "Business",
+    "businessDesc": "MSME & Startup",
+    "housing": "Housing",
+    "housingDesc": "PM Awas & Home Loans",
+    "women": "Women",
+    "womenDesc": "Women Empowerment",
+    "government": "Government",
+    "governmentDesc": "Central & State",
+    "employment": "Employment",
+    "employmentDesc": "Jobs & Skill Development"
+  },
+  "schemes": {
+    "title": "Government Schemes",
+    "subtitle": "Explore all available government schemes",
+    "searchPlaceholder": "Search schemes...",
+    "filter": "Filter",
+    "allCategories": "All Categories",
+    "noSchemes": "No schemes found",
+    "viewDetails": "View Details",
+    "deadline": "Deadline",
+    "save": "Save",
+    "saved": "Saved"
+  },
+  "schemeDetails": {
+    "back": "Go Back",
+    "keyInfo": "Key Information",
+    "state": "State",
+    "targetAudience": "Target Audience",
+    "startDate": "Start Date",
+    "applicationDeadline": "Application Deadline",
+    "eligibility": "Eligibility Criteria",
+    "benefits": "Benefits & Rewards",
+    "documents": "Required Documents",
+    "applicationProcess": "Application Process",
+    "applyNow": "Apply Now",
+    "officialWebsite": "Official Website",
+    "applyHere": "Apply Here",
+    "postedBy": "Posted by",
+    "postedOn": "Posted on",
+    "contactForDetails": "Please visit the official website for application details.",
+    "loading": "Loading scheme details...",
+    "notFound": "Scheme not found",
+    "goToDashboard": "Go Back to Dashboard"
+  },
+  "schemeFields": {
+    "name": "Scheme Name",
+    "description": "Description",
+    "department": "Department",
+    "category": "Category",
+    "eligibility": "Eligibility Criteria",
+    "benefits": "Benefits & Rewards",
+    "documentsRequired": "Required Documents",
+    "applicationProcess": "Application Process",
+    "state": "State",
+    "targetAudience": "Target Audience",
+    "officialWebsite": "Official Website",
+    "applicationLink": "Application Link",
+    "startDate": "Start Date",
+    "deadline": "Application Deadline",
+    "status": "Status",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "about": {
+    "title": "About PostSahay",
+    "mission": "Our Mission",
+    "missionText": "PostSahay is dedicated to bridging the gap between government schemes and the people who need them most. We provide a comprehensive platform where citizens can easily discover, understand, and apply for various government schemes designed to improve their lives.",
+    "whatWeDo": "What We Do",
+    "vision": "Our Vision",
+    "visionText": "To create an India where every citizen has easy access to government welfare schemes and can benefit from the opportunities provided by the government. We believe that information is power, and by making scheme information accessible and understandable, we empower citizens to improve their lives."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "sendMessage": "Send us a message",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "contactInfo": "Contact Information",
+    "phone": "Phone",
+    "address": "Address",
+    "officeHours": "Office Hours",
+    "success": "Thank you for your message. We will get back to you soon!"
+  },
+  "saved": {
+    "title": "Saved Schemes",
+    "empty": "You haven't saved any schemes yet.",
+    "emptyDesc": "Click the heart icon on any scheme to save it for later."
+  },
+  "auth": {
+    "loginTitle": "Login to your account",
+    "signupTitle": "Create your account",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "mobile": "Mobile Number",
+    "loginBtn": "Login",
+    "signupBtn": "Sign Up",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "loginError": "Login failed",
+    "signupError": "Registration failed"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "quickStats": "Quick Stats",
+    "totalSchemes": "Total Schemes",
+    "savedSchemes": "Saved Schemes",
+    "recentSchemes": "Recent Schemes",
+    "recommended": "Recommended for You",
+    "searchPlaceholder": "Search schemes...",
+    "viewAll": "View All"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "changePassword": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "updatePassword": "Update Password",
+    "changeUsername": "Change Username",
+    "currentUsername": "Current Username",
+    "newUsername": "New Username",
+    "updateUsername": "Update Username",
+    "editProfile": "Edit Profile",
+    "fullName": "Full Name",
+    "mobile": "Mobile Number",
+    "updateProfile": "Update Profile",
+    "saveChanges": "Save Changes"
+  },
+  "admin": {
+    "dashboard": "Admin Dashboard",
+    "manageSchemes": "Manage Schemes",
+    "addScheme": "Add Scheme",
+    "editScheme": "Edit Government Scheme",
+    "manageUsers": "Manage Users",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "back": "Back",
+    "totalUsers": "Total Users",
+    "totalSchemes": "Total Schemes",
+    "activeSchemes": "Active Schemes",
+    "recentSchemes": "Recent Schemes",
+    "addNotification": "Add Notification",
+    "notificationTitle": "Notification Title",
+    "notificationMessage": "Notification Message",
+    "sendNotification": "Send Notification",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View"
+  },
+  "howItWorks": {
+    "title": "How PostSahay Works",
+    "subtitle": "Find, understand, and apply for government schemes in just a few simple steps.",
+    "process": "Process",
+    "step1": {
+      "title": "Search Scheme",
+      "description": "Search government schemes using keywords, categories, or departments."
+    },
+    "step2": {
+      "title": "Read Details",
+      "description": "View benefits, eligibility, required documents, and deadlines."
+    },
+    "step3": {
+      "title": "Check Eligibility",
+      "description": "Verify whether you meet all eligibility criteria before applying."
+    },
+    "step4": {
+      "title": "Prepare Documents",
+      "description": "Keep all required documents ready for a smooth application process."
+    },
+    "step5": {
+      "title": "Apply Online",
+      "description": "Use the official government website link to submit your application."
+    },
+    "step6": {
+      "title": "Track Status",
+      "description": "Track your application status using the official government portal."
+    }
+  },
+  "features": {
+    "whyChooseUs": "Why Choose Us",
+    "title": "Everything You Need in One Place",
+    "subtitle": "PostSahay helps citizens easily discover government schemes, understand eligibility, collect required documents, and apply through official portals without confusion.",
+    "smartSearch": "Smart Search",
+    "smartSearchDesc": "Quickly search government schemes by category, department, eligibility, or keywords.",
+    "verifiedInfo": "Verified Information",
+    "verifiedInfoDesc": "All scheme details are collected from official government sources for better reliability.",
+    "multilingual": "Multilingual",
+    "multilingualDesc": "Access information in English, Marathi, and Hindi with an easy language switch.",
+    "eligibilityChecker": "Eligibility Checker",
+    "eligibilityCheckerDesc": "View eligibility criteria, required documents, benefits, and application process in one place.",
+    "latestUpdates": "Latest Updates",
+    "latestUpdatesDesc": "Receive notifications about new schemes, deadlines, and important announcements.",
+    "aiRecommendations": "AI Recommendations",
+    "aiRecommendationsDesc": "Discover schemes that match your profile using AI-powered personalized recommendations.",
+    "learnMore": "Learn More"
+  }
+}

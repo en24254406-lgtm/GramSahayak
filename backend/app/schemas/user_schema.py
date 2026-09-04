@@ -1,0 +1,16 @@
+from pydantic import BaseModel, EmailStr
+from typing import Optional
+
+
+class UserRegister(BaseModel):
+    full_name: str
+    email: EmailStr
+    mobile: str
+    password: str
+    state: Optional[str] = None
+    district: Optional[str] = None
+
+
+class UserLogin(BaseModel):
+    email: EmailStr
+    password: str
